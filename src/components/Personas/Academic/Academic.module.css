@@ -1,0 +1,72 @@
+.container {
+    background-color: #fdfbf7;
+    /* Off-white paper color */
+    color: #2c2c2c;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    height: 100%;
+    width: 100%;
+    padding: 3rem;
+    overflow-y: auto;
+    line-height: 1.6;
+}
+
+.header {
+    border-bottom: 2px solid #2c2c2c;
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.subtitle {
+    font-style: italic;
+    font-size: 1.2rem;
+    color: #555;
+}
+
+.section {
+    margin-bottom: 3rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.sectionTitle {
+    font-size: 1.5rem;
+    font-weight: 600;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.paper {
+    background: white;
+    padding: 2rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e0e0e0;
+    margin-bottom: 2rem;
+}
+
+.paperTitle {
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.meta {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+.abstract {
+    font-size: 1rem;
+    color: #333;
+}

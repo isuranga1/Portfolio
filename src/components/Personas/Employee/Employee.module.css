@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+.container {
+    background-color: #f5f6fa;
+    color: #2f3640;
+    font-family: 'Roboto', sans-serif;
+    height: 100%;
+    width: 100%;
+    overflow-y: auto;
+    display: flex;
+}
+
+.sidebar {
+    width: 300px;
+    background-color: #2c3e50;
+    color: white;
+    padding: 3rem 2rem;
+    flex-shrink: 0;
+}
+
+.profilePic {
+    width: 150px;
+    height: 150px;
+    background-color: #bdc3c7;
+    border-radius: 50%;
+    margin: 0 auto 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+.name {
+    text-align: center;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.role {
+    text-align: center;
+    font-weight: 300;
+    opacity: 0.8;
+    margin-bottom: 3rem;
+}
+
+.contactInfo h3 {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.contactItem {
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.mainContent {
+    flex: 1;
+    padding: 4rem;
+}
+
+.section {
+    margin-bottom: 3rem;
+}
+
+.sectionTitle {
+    font-size: 1.8rem;
+    color: #2c3e50;
+    border-left: 5px solid #3498db;
+    padding-left: 1rem;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.job {
+    margin-bottom: 2rem;
+}
+
+.jobHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 0.5rem;
+}
+
+.jobTitle {
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.jobCompany {
+    font-weight: 500;
+    color: #3498db;
+}
+
+.jobDate {
+    font-style: italic;
+    color: #7f8c8d;
+}
+
+.jobDesc {
+    line-height: 1.6;
+    color: #57606f;
+}
+
+.projectGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.projectCard {
+    background: white;
+    padding: 1.5rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    border-top: 3px solid #3498db;
+}

@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@300;400&display=swap');
+
+.container {
+    background-color: #1a1a1a;
+    color: #fff;
+    font-family: 'Lato', sans-serif;
+    height: 100%;
+    width: 100%;
+    overflow-y: auto;
+}
+
+.slide {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 10%;
+    border-bottom: 1px solid #333;
+}
+
+.slideTitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 4rem;
+    margin-bottom: 2rem;
+    background: -webkit-linear-gradient(#eee, #333);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.slideContent {
+    font-size: 1.5rem;
+    line-height: 1.8;
+    max-width: 800px;
+    color: #ccc;
+}
+
+.statsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+    margin-top: 3rem;
+}
+
+.statItem {
+    text-align: center;
+}
+
+.statNumber {
+    font-size: 3.5rem;
+    font-weight: 300;
+    display: block;
+    color: #fff;
+    margin-bottom: 0.5rem;
+}
+
+.statLabel {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+    color: #666;
+}
+
+.ctaButton {
+    background: white;
+    color: black;
+    border: none;
+    padding: 1rem 3rem;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 3rem;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.ctaButton:hover {
+    background: #ccc;
+}
